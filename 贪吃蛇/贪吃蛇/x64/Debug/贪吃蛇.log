@@ -1,0 +1,66 @@
+﻿  main.cpp
+D:\hobby\Code\贪吃蛇\main.cpp(63,13): warning C4244: “参数”: 从“time_t”转换到“unsigned int”，可能丢失数据
+D:\hobby\Code\贪吃蛇\main.cpp(119,13): warning C4244: “参数”: 从“time_t”转换到“unsigned int”，可能丢失数据
+D:\hobby\Code\贪吃蛇\main.cpp(856,23): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+D:\hobby\Code\贪吃蛇\main.cpp(855,37): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+D:\hobby\Code\贪吃蛇\main.cpp(864,51): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+D:\hobby\Code\贪吃蛇\main.cpp(864,24): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+D:\hobby\Code\贪吃蛇\main.cpp(863,38): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+D:\hobby\Code\贪吃蛇\main.cpp(869,24): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+D:\hobby\Code\贪吃蛇\main.cpp(868,65): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+D:\hobby\Code\贪吃蛇\main.cpp(868,38): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+D:\hobby\Code\贪吃蛇\main.cpp(876,51): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+D:\hobby\Code\贪吃蛇\main.cpp(876,24): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+D:\hobby\Code\贪吃蛇\main.cpp(875,63): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+D:\hobby\Code\贪吃蛇\main.cpp(881,49): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+D:\hobby\Code\贪吃蛇\main.cpp(880,65): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+D:\hobby\Code\贪吃蛇\main.cpp(880,38): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+D:\hobby\Code\贪吃蛇\main.cpp(892,48): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+D:\hobby\Code\贪吃蛇\main.cpp(891,62): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+D:\hobby\Code\贪吃蛇\main.cpp(900,51): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+D:\hobby\Code\贪吃蛇\main.cpp(900,24): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+D:\hobby\Code\贪吃蛇\main.cpp(899,63): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+D:\hobby\Code\贪吃蛇\main.cpp(905,49): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+D:\hobby\Code\贪吃蛇\main.cpp(904,65): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+D:\hobby\Code\贪吃蛇\main.cpp(904,38): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+D:\hobby\Code\贪吃蛇\main.cpp(912,51): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+D:\hobby\Code\贪吃蛇\main.cpp(912,24): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+D:\hobby\Code\贪吃蛇\main.cpp(911,38): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+D:\hobby\Code\贪吃蛇\main.cpp(917,24): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+D:\hobby\Code\贪吃蛇\main.cpp(916,65): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+D:\hobby\Code\贪吃蛇\main.cpp(916,38): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+D:\hobby\Code\贪吃蛇\main.cpp(933,43): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+D:\hobby\Code\贪吃蛇\main.cpp(933,24): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+D:\hobby\Code\贪吃蛇\main.cpp(939,44): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+D:\hobby\Code\贪吃蛇\main.cpp(939,24): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+D:\hobby\Code\贪吃蛇\main.cpp(940,44): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+D:\hobby\Code\贪吃蛇\main.cpp(940,24): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+D:\hobby\Code\贪吃蛇\main.cpp(944,44): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+D:\hobby\Code\贪吃蛇\main.cpp(944,24): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+D:\hobby\Code\贪吃蛇\main.cpp(945,44): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+D:\hobby\Code\贪吃蛇\main.cpp(945,24): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+D:\hobby\Code\贪吃蛇\main.cpp(949,44): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+D:\hobby\Code\贪吃蛇\main.cpp(949,25): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+D:\hobby\Code\贪吃蛇\main.cpp(950,44): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+D:\hobby\Code\贪吃蛇\main.cpp(950,25): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+D:\hobby\Code\贪吃蛇\main.cpp(954,44): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+D:\hobby\Code\贪吃蛇\main.cpp(954,25): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+D:\hobby\Code\贪吃蛇\main.cpp(955,44): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+D:\hobby\Code\贪吃蛇\main.cpp(955,25): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+D:\hobby\Code\贪吃蛇\main.cpp(959,44): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+D:\hobby\Code\贪吃蛇\main.cpp(959,24): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+D:\hobby\Code\贪吃蛇\main.cpp(960,44): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+D:\hobby\Code\贪吃蛇\main.cpp(960,24): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+D:\hobby\Code\贪吃蛇\main.cpp(987,24): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+D:\hobby\Code\贪吃蛇\main.cpp(986,38): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+D:\hobby\Code\贪吃蛇\main.cpp(990,49): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+D:\hobby\Code\贪吃蛇\main.cpp(989,63): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+D:\hobby\Code\贪吃蛇\main.cpp(1005,48): warning C4838: 从“double”转换到“LONG”需要收缩转换
+D:\hobby\Code\贪吃蛇\main.cpp(1005,48): warning C4244: “初始化”: 从“double”转换到“LONG”，可能丢失数据
+D:\hobby\Code\贪吃蛇\main.cpp(1006,23): warning C4838: 从“double”转换到“LONG”需要收缩转换
+D:\hobby\Code\贪吃蛇\main.cpp(1006,23): warning C4244: “初始化”: 从“double”转换到“LONG”，可能丢失数据
+D:\hobby\Code\贪吃蛇\main.cpp(1007,48): warning C4838: 从“double”转换到“LONG”需要收缩转换
+D:\hobby\Code\贪吃蛇\main.cpp(1007,48): warning C4244: “初始化”: 从“double”转换到“LONG”，可能丢失数据
+D:\hobby\Code\贪吃蛇\main.cpp(1008,23): warning C4838: 从“double”转换到“LONG”需要收缩转换
+D:\hobby\Code\贪吃蛇\main.cpp(1008,23): warning C4244: “初始化”: 从“double”转换到“LONG”，可能丢失数据
+  贪吃蛇.vcxproj -> D:\hobby\Code\贪吃蛇\x64\Debug\贪吃蛇.exe
